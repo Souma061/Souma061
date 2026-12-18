@@ -40,6 +40,18 @@
 
 ---
 
+### 💼 Currently Working
+
+**Technical Lead & Full-Stack Software Engineer @ [ShapeNXT.com](https://shapenxt.com)** · `Jul 2026 – Present` · `Remote`
+
+- Engineered and shipped production features across the company web platform, LMS ([learn.shapenxt.com](https://learn.shapenxt.com)), and internal CRM using **Next.js, TypeScript, PostgreSQL, and MongoDB**.
+- Rebuilt company marketing infrastructure from scratch, owning full-stack implementation, performance tuning, and automated deployment pipelines.
+- Architected an in-platform blog content authoring and publishing system for the LMS, enabling autonomous course marketing without engineering dependencies.
+- Led end-to-end **database migrations**, ensuring schema consistency, data integrity, and zero-downtime transitions across production services.
+- ReBuilding a complete **HRMS (Human Resource Management System)** from the ground up to streamline internal operations and employee management.
+
+---
+
 ### 📝 Technical Deep Dive & Key Engineering Wins
 
 > Highlights demonstrating backend, search systems, performance tuning, and distributed architectures:
@@ -54,13 +66,13 @@
 
 ### 🚀 Featured & Distributed Systems Projects
 
-| Project | Description & Architecture | Tech Stack | Links |
-| :--- | :--- | :--- | :---: |
-| **[`Search-Engine (DevDocs)`](https://github.com/Souma061/Search-Engine)** | Production-grade developer search engine with an asynchronous BFS web crawler, Turso (libSQL FTS5) inverted indexing, Okapi BM25 ranking, and sliding-window rate limiting.<br/><sub>`BFS Crawler` `Inverted Index` `Okapi BM25` `Rate Limiting`</sub> | `TypeScript`<br/>`React 19`<br/>`Turso (libSQL)`<br/>`Vercel` | [🚀 Live Demo](https://searchengine-jade.vercel.app)<br/>[📦 Repo](https://github.com/Souma061/Search-Engine) |
-| **[`Event-Booking-Service`](https://github.com/Souma061/Event-Booking-Service)** | High-concurrency event ticketing platform bench-tested to 1,013 req/s with atomic seat reservations, Cashfree payment gateway integration, and Redis distributed locks.<br/><sub>`Distributed Locks` `TTL Cache` `Async Workers` `Load Testing`</sub> | `FastAPI`<br/>`React`<br/>`TypeScript`<br/>`PostgreSQL`<br/>`Redis` | [🚀 Live Demo](https://github.com/Souma061/Event-Booking-Service)<br/>[📦 Repo](https://github.com/Souma061/Event-Booking-Service) |
-| **[`kafka-learning`](https://github.com/Souma061/kafka-learning)** | Order, inventory, and notification microservices communicating asynchronously with transactional outbox publishing, leader election, and dead-letter queues.<br/><sub>`Outbox Pattern` `Leader Election` `DLQ` `Idempotency` `Circuit Breaker`</sub> | `FastAPI`<br/>`Apache Kafka`<br/>`Redis`<br/>`PostgreSQL`<br/>`Docker` | [📦 Repo](https://github.com/Souma061/kafka-learning) |
-| **[`Webhook-Relay-Service`](https://github.com/Souma061/Webhook-Relay-Service)** | High-performance, self-hostable, decoupled webhook ingestion and payload transformation service with automated retry backoffs and idempotent delivery.<br/><sub>`Event Streaming` `Decoupled Queues` `Retry Engine` `Idempotent Delivery`</sub> | `FastAPI`<br/>`Apache Kafka`<br/>`Docker`<br/>`TypeScript` | [📦 Repo](https://github.com/Souma061/Webhook-Relay-Service) |
-| **[`LinguaChat`](https://github.com/Souma061/LinguaChat)** | Real-time bi-directional messaging application with automated on-the-fly language translation across active chat rooms.<br/><sub>`WebSockets` `Bi-directional Messaging` `Room State`</sub> | `Socket.IO`<br/>`Node.js`<br/>`Express`<br/>`React` | [📦 Repo](https://github.com/Souma061/LinguaChat) |
+| Project                                                                          | Description & Architecture                                                                                                                                                                                                                             | Tech Stack                                                             |                                                               Links                                                                |
+| :------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------: |
+| **[`Search-Engine (DevDocs)`](https://github.com/Souma061/Search-Engine)**       | Production-grade developer search engine with an asynchronous BFS web crawler, Turso (libSQL FTS5) inverted indexing, Okapi BM25 ranking, and sliding-window rate limiting.<br/><sub>`BFS Crawler` `Inverted Index` `Okapi BM25` `Rate Limiting`</sub> | `TypeScript`<br/>`React 19`<br/>`Turso (libSQL)`<br/>`Vercel`          |           [🚀 Live Demo](https://searchengine-jade.vercel.app)<br/>[📦 Repo](https://github.com/Souma061/Search-Engine)            |
+| **[`Event-Booking-Service`](https://github.com/Souma061/Event-Booking-Service)** | High-concurrency event ticketing platform bench-tested to 1,013 req/s with atomic seat reservations, Cashfree payment gateway integration, and Redis distributed locks.<br/><sub>`Distributed Locks` `TTL Cache` `Async Workers` `Load Testing`</sub>  | `FastAPI`<br/>`React`<br/>`TypeScript`<br/>`PostgreSQL`<br/>`Redis`    | [🚀 Live Demo](https://github.com/Souma061/Event-Booking-Service)<br/>[📦 Repo](https://github.com/Souma061/Event-Booking-Service) |
+| **[`kafka-learning`](https://github.com/Souma061/kafka-learning)**               | Order, inventory, and notification microservices communicating asynchronously with transactional outbox publishing, leader election, and dead-letter queues.<br/><sub>`Outbox Pattern` `Leader Election` `DLQ` `Idempotency` `Circuit Breaker`</sub>   | `FastAPI`<br/>`Apache Kafka`<br/>`Redis`<br/>`PostgreSQL`<br/>`Docker` |                                       [📦 Repo](https://github.com/Souma061/kafka-learning)                                        |
+| **[`Webhook-Relay-Service`](https://github.com/Souma061/Webhook-Relay-Service)** | High-performance, self-hostable, decoupled webhook ingestion and payload transformation service with automated retry backoffs and idempotent delivery.<br/><sub>`Event Streaming` `Decoupled Queues` `Retry Engine` `Idempotent Delivery`</sub>        | `FastAPI`<br/>`Apache Kafka`<br/>`Docker`<br/>`TypeScript`             |                                    [📦 Repo](https://github.com/Souma061/Webhook-Relay-Service)                                    |
+| **[`LinguaChat`](https://github.com/Souma061/LinguaChat)**                       | Real-time bi-directional messaging application with automated on-the-fly language translation across active chat rooms.<br/><sub>`WebSockets` `Bi-directional Messaging` `Room State`</sub>                                                            | `Socket.IO`<br/>`Node.js`<br/>`Express`<br/>`React`                    |                                         [📦 Repo](https://github.com/Souma061/LinguaChat)                                          |
 
 ---
 
@@ -85,6 +97,17 @@
   <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white" alt="Socket.io" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
   <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+</p>
+</details>
+
+<details open>
+<summary><b>🤖 AI Engineering & LLM Stack</b></summary>
+<br/>
+<p align="left">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" />
 </p>
 </details>
 
@@ -163,11 +186,11 @@
 
   <img src="https://github-readme-streak-stats.herokuapp.com?user=Souma061&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
 
-  <br/><br/>
+<br/><br/>
 
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Souma061&custom_title=Contribution%20Graph&bg_color=0D1117&color=58A6FF&line=F8D866&point=FFFFFF&area_color=58A6FF22&title_color=58A6FF&area=true&hide_border=true&radius=12" width="95%" alt="Activity Graph" />
 
-  <br/><br/>
+<br/><br/>
 
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
 
