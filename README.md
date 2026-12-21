@@ -16,6 +16,15 @@ B.Sc Computer Science student · India
 | **Webhook-Relay-Service** | Self-hostable webhook ingestion, transformation, and delivery.<br/>Kafka pipelines, idempotency, exponential retry backoff, circuit breakers, and dead-letter replay. | [Code](https://github.com/Souma061/Webhook-Relay-Service) |
 | **LinguaChat** | Real-time chat with automatic translation.<br/>Socket.IO messaging and room state across active conversations. | [Code](https://github.com/Souma061/LinguaChat) |
 
+## AI Engineering
+
+Exploring language model fundamentals and GPT implementations in [Ai-Engineering](https://github.com/Souma061/Ai-Engineering).
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square)
+
 ## Open Source
 
 - **[elixpo/sketch.elixpo #352](https://github.com/elixpo/sketch.elixpo/pull/352) — merged:** Added 17 Vitest tests for SVG graph rendering, covering axes, themes, XML escaping, invalid equations, and discontinuous domains. Verified against the full 810-test unit suite.
